@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enjoy RM88 Experience | by s36bet™️ Malaysia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#808080] flex items-start justify-center m-0 p-0">
+  <div class="bg-[#272727] w-full max-w-md min-h-screen flex flex-col">
+    <header class="bg-[#1f1f1f] text-white flex items-center justify-between py-4 px-4 shrink-0">
+      <!-- Back Button -->
+      <a href="https://www.s36my.com" class="flex items-center text-normal md:text-base cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-chevron-left-icon lucide-chevron-left text-2xl">
+          <path d="m15 18-6-6 6-6" />
+        </svg>
+        <span class="-ml-2">Back</span>
+      </a>
+      <div class="flex flex-col items-center space-y-0.5">
+        <!-- First line of text -->
+        <div class="text-lg font-normal">
+          Fair • Fun • Fortune
+        </div>
+      </div>
+      <!-- JOIN button -->
+      <a href="https://www.s36my.com/en-US?overlay=register" class="  text-sm cursor-pointer">
+        <button class="px-4 py-1 border border-white rounded-full transition">
+          JOIN
+        </button>
+      </a>
+    </header>
+    <!-- Video -->
+    <div class=" flex flex-col flex-1">
+      <div class=" w-full">
+        <video controls autoplay muted loop playsinline webkit-playsinline crossorigin="anonymous" preload="auto"
+          poster="https://cdn.s36tips.com/KV.png" class="w-full h-auto object-cover">
+          <source src="https://cdn.s36tips.com/0916.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <!-- The main text content -->
+      <main class="flex flex-col items-center text-center justify-center flex-1 px-4 py-8 gap-4 sm:gap-6 lg:gap-8">
+        <!-- First Section -->
+        <div class="flex flex-col items-center justify-center basis-[40%] grow">
+          <div class="text-white text-2xl font-normal flex flex-col items-center gap-2 relative">
+            <div class="relative flex items-center justify-center mx-auto">
+              <img src="https://cdn.s36tips.com/gold-chip-top.png" alt="Coin"
+                class="absolute -left-9 sm:-left-10 md:-left-12 -translate-y-6 w-12 h-12 " />
+              <span>fair gameplay</span>, fast payouts
+            </div>
+            <div>full thrills and fully trusted!</div>
+          </div>
+        </div>
+        <!-- Second Section -->
+        <div class="relative flex flex-col items-center justify-center basis-[60%] grow">
+          <!-- Black chip  -->
+          <img src="https://cdn.s36tips.com/black-chip.png" alt="Chip"
+            class="absolute -left-9 sm:-left-8 md:-left-10 top-0 w-12 h-12 " />
+          <!-- Gold mid chip -->
+          <img src="https://cdn.s36tips.com/gold-chip-mid.png" alt="Chip"
+            class="absolute -right-9 sm:-right-8 md:-right-9 -top-1 sm:-top-2 md:-top-3 w-12 h-12" />
+          <div class="flex flex-col items-center">
+            <div class="text-[#FFA909] text-5xl font-bold">FREE RM88</div>
+            <div class="text-white font-semibold text-3xl italic">For New Players</div>
+          </div>
+          <a href="https://www.s36my.com/en-US/rewards"
+            class="mt-6 block w-full max-w-[300px] text-center bg-[#FFA909] text-[#121212] text-3xl font-bold px-14 py-3 rounded-md">
+            CLAIM NOW
+          </a>
+        </div>
+      </main>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-[#121212] mt-auto text-white text-xs leading-relaxed px-4 py-10">
+      <p class="text-left">
+        <span class="font-bold">AnyTime. AnyWhere. Any Devices!</span>
+        Play over 5,000+ games on your phone, tablet, laptop or PC, pick from
+        live casino, slots, fishing, poker, sports, and more. Enjoy bigger bonuses
+        and better benefits.
+        <br />
+        <a href="https://www.s36my.com/en-US/mobile-app/android" class="text-[#f2b70c] underline">
+          View More
+        </a>
+      </p>
+    </footer>
+  </div>
+  <!-- Landscape warning watermark -->
+  <div id="rotate-warning" class="hidden fixed inset-0 bg-black/70 z-50 flex justify-center items-center">
+    <img src="https://cdn.s36tips.com/rotate-horizontal.png" alt="Rotate Device"
+      class="w-40 sm:w-56 md:w-64 opacity-90" />
+  </div>
+
+  <script>
+    function isMobileDevice() {
+      return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    }
+
+    function checkOrientation() {
+      const warning = document.getElementById("rotate-warning");
+      if (isMobileDevice()) {
+        if (window.innerWidth > window.innerHeight) {
+          warning.style.display = "flex"; // Show overlay
+        } else {
+          warning.style.display = "none"; // Hide overlay
+        }
+      } else {
+        warning.style.display = "none"; // Always hide on desktop
+      }
+    }
+
+    window.addEventListener("resize", checkOrientation);
+    window.addEventListener("orientationchange", checkOrientation);
+    window.addEventListener("load", checkOrientation);
+  </script>
+
+</body>
+
+</html>
